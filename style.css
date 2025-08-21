@@ -1,0 +1,57 @@
+.head{
+    background-color:orangered;
+}
+.head1{
+   color: aliceblue;
+    text-align: center;
+}
+body{
+    background-color: black;
+  
+}
+.about,.features,.footer1,.why{
+    color: aliceblue;
+    text-align: center;  
+     margin-top: 100px;  
+}
+.box {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#red {
+    background-color: red;
+    text-align: center;
+    
+}
+
+#green {
+    background-color: orangered;
+    text-align: center;
+   
+}
+
+#black {
+    background-color: orangered;
+    text-align: center;
+}
+
+#blue {
+    background-color:rgb(12, 8, 6);
+    text-align: center;
+}
+#section{
+    display: flex;/*horizondal ayittu style cheyyan*/
+    justify-content: space-between;/*space parann kodukkan*/
+    align-items: center;/*align cheyyan*/
+    /*flex-direction: column;/*horizondal ayittulathine verticalliy style cheyyan*/
+   /* height: 1600px;*/
+margin-top: 100px;
+}
+.foot{
+    background-color: orangered;
+}
+
+   
